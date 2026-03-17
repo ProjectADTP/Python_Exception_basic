@@ -1,8 +1,5 @@
-first_number = input("Введите первое число:")
-second_number = input("Введите первое число:")
-
 try:
-    result = int(first_number) / int(second_number)
+    result = int(input("Введите первое число:")) / int(input("Введите первое число:"))
 except ValueError:
     print("\nОшибка! Введите числовые значения!\n")
 except ZeroDivisionError:
